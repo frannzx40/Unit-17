@@ -1,0 +1,26 @@
+{
+    "model_name": "FC_Barcelona_Market_Value_RF",
+    "model_type": "RandomForestRegressor",
+    "task": "regression",
+    "target": "market_value_in_eur",
+    "features": [
+        "height_in_cm",
+        "highest_market_value_in_eur",
+        "is_lefty",
+        "is_attack"
+    ],
+    "metrics": {
+        "cv_mae_eur": 1237435.38,
+        "test_mae_eur": 1172144.08,
+        "test_rmse_eur": 3690261.52,
+        "baseline_rule_test_mae_eur": 2051148.72
+    },
+    "library_versions": {
+        "python": "3.13",
+        "scikit-learn": "1.9.1",
+        "pandas": "3.1.1",
+        "numpy": "2.5.5",
+        "joblib": "1.6.0"
+    },
+    "random_state": 42
+}
